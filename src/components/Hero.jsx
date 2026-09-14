@@ -5,7 +5,7 @@ import { siteConfig } from '../config/site';
 import { useLanguage } from '../context/LanguageContext';
 
 export default function Hero() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
 
   return (
     <section id="hero" className="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden bg-radial-hero">
@@ -49,7 +49,7 @@ export default function Hero() {
               </a>
 
               <a
-                href={siteConfig.getWaLink()}
+                href={siteConfig.getWaLink(lang, 'general')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-[#12121a] hover:bg-[#181826] text-white font-bold text-base tracking-wide border border-white/15 hover:border-[#ff4d5e]/50 hover:-translate-y-0.5 transition-all duration-200"

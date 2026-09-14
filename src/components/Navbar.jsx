@@ -30,11 +30,11 @@ export default function Navbar() {
   ];
 
   return (
-    <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+    <nav className={`fixed left-0 right-0 z-50 transition-all duration-300 ${
       scrolled 
         ? 'bg-[#0a0a0f]/90 backdrop-blur-lg border-b border-white/10 shadow-lg shadow-black/50 py-3' 
         : 'bg-[#0a0a0f]/60 backdrop-blur-md border-b border-white/5 py-4'
-    }`}>
+    }`} style={{ top: '34px' }}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           
@@ -84,9 +84,9 @@ export default function Navbar() {
               <Globe className="w-3.5 h-3.5 text-[#ff4d5e]" />
             </button>
 
-            {/* Chat Admin Button */}
+            {/* Chat Admin Button — bilingual WA message based on current lang */}
             <a
-              href={siteConfig.getWaLink()}
+              href={siteConfig.getWaLink(lang, 'general')}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-[#ff4d5e] to-[#ff8577] text-white font-bold text-sm tracking-wide shadow-lg shadow-[#ff4d5e]/25 hover:shadow-[#ff4d5e]/40 hover:scale-105 active:scale-95 transition-all duration-200"
@@ -139,7 +139,7 @@ export default function Navbar() {
             </button>
 
             <a
-              href={siteConfig.getWaLink()}
+              href={siteConfig.getWaLink(lang, 'general')}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setIsOpen(false)}

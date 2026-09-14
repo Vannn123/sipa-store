@@ -5,7 +5,7 @@ import { siteConfig } from '../config/site';
 import { useLanguage } from '../context/LanguageContext';
 
 export default function Testimonials() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   const [selectedImage, setSelectedImage] = useState(null);
 
   return (
@@ -72,7 +72,7 @@ export default function Testimonials() {
         {/* View All Testimonials Button */}
         <div className="mt-12 text-center">
           <a
-            href={siteConfig.getWaLink("Halo Admin, saya mau cek testimoni lengkap")}
+            href={siteConfig.getWaLink(lang, 'general')}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-[#181826] hover:bg-[#202033] border border-white/15 hover:border-[#ff4d5e]/40 text-white font-bold text-sm tracking-wide shadow-lg transition-all"

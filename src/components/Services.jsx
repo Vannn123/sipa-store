@@ -80,7 +80,7 @@ export default function Services() {
                     {service.tag}
                   </span>
                   <a
-                    href={siteConfig.getWaLink(`Halo Admin, saya tertarik dengan layanan ${title}`)}
+                    href={siteConfig.getWaLink(lang, service.id)}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-sm font-bold text-[#ff4d5e] hover:text-[#ff8577] transition-colors group/link"

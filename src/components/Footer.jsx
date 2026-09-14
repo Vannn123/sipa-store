@@ -1,11 +1,11 @@
-import React from 'react';
+﻿import React from 'react';
 import logo from '../assets/images/logo.png';
-import { ShieldCheck, MessageSquare, Instagram } from 'lucide-react';
+import { ShieldCheck, MessageSquare, Instagram, Radio } from 'lucide-react';
 import { siteConfig } from '../config/site';
 import { useLanguage } from '../context/LanguageContext';
 
 export default function Footer() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
 
   return (
     <footer className="bg-[#07070b] border-t border-white/10 text-gray-400 pt-12 pb-10">
@@ -31,26 +31,48 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* Social Badges: WhatsApp & Instagram */}
-          <div className="flex items-center gap-3">
-            <a
-              href={siteConfig.getWaLink()}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-10 h-10 rounded-xl bg-[#12121a] border border-white/10 flex items-center justify-center text-gray-300 hover:text-white hover:border-[#ff4d5e] hover:bg-[#ff4d5e]/20 transition-all shadow-md"
-              aria-label="WhatsApp Admin"
-            >
-              <MessageSquare className="w-4 h-4" />
-            </a>
-            <a
-              href={siteConfig.instagramUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-10 h-10 rounded-xl bg-[#12121a] border border-white/10 flex items-center justify-center text-gray-300 hover:text-white hover:border-[#ff4d5e] hover:bg-[#ff4d5e]/20 transition-all shadow-md"
-              aria-label="Instagram Sipa Store"
-            >
-              <Instagram className="w-4 h-4" />
-            </a>
+          {/* Social Badges: WhatsApp, Instagram & WhatsApp Channel */}
+          <div className="flex flex-col gap-3">
+            <p className="text-xs text-gray-500 font-semibold uppercase tracking-widest">
+              {lang === 'id' ? 'Hubungi Kami' : 'Contact Us'}
+            </p>
+            <div className="flex items-center gap-3">
+              {/* WhatsApp Admin */}
+              <a
+                href={siteConfig.getWaLink(lang, 'general')}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 px-3 py-2 rounded-xl bg-[#12121a] border border-white/10 text-gray-300 hover:text-white hover:border-[#4ade80] hover:bg-[#4ade80]/10 transition-all shadow-md text-xs font-semibold"
+                aria-label="WhatsApp Admin"
+              >
+                <MessageSquare className="w-4 h-4 text-[#4ade80]" />
+                <span>WhatsApp</span>
+              </a>
+
+              {/* Instagram */}
+              <a
+                href={siteConfig.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 px-3 py-2 rounded-xl bg-[#12121a] border border-white/10 text-gray-300 hover:text-white hover:border-[#f9a8d4] hover:bg-[#f9a8d4]/10 transition-all shadow-md text-xs font-semibold"
+                aria-label="Instagram Sipa Store"
+              >
+                <Instagram className="w-4 h-4 text-[#f9a8d4]" />
+                <span>Instagram</span>
+              </a>
+
+              {/* WhatsApp Channel */}
+              <a
+                href={siteConfig.whatsappChannel}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 px-3 py-2 rounded-xl bg-[#12121a] border border-white/10 text-gray-300 hover:text-white hover:border-[#34d399] hover:bg-[#34d399]/10 transition-all shadow-md text-xs font-semibold"
+                aria-label="Saluran WhatsApp Sipa Store"
+              >
+                <Radio className="w-4 h-4 text-[#34d399]" />
+                <span>{lang === 'id' ? 'WA Channel' : 'WA Channel'}</span>
+              </a>
+            </div>
           </div>
 
         </div>

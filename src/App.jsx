@@ -1,4 +1,5 @@
 import React from 'react';
+import AnnouncementBar from './components/AnnouncementBar';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Services from './components/Services';
@@ -15,11 +16,14 @@ export default function App() {
         {/* Initial Language Selection Modal */}
         <LanguageModal />
 
-        {/* 1. Navbar */}
+        {/* 0. Announcement/Running-Text Bar (sticky, always visible) */}
+        <AnnouncementBar />
+
+        {/* 1. Navbar — pushed down 34px to clear announcement bar */}
         <Navbar />
 
-        {/* Main Content Sections */}
-        <main>
+        {/* Main Content — pushed down extra 34px so hero isn't hidden under bars */}
+        <main style={{ paddingTop: '34px' }}>
           {/* 2. Hero Section */}
           <Hero />
 
