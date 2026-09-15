@@ -53,7 +53,7 @@ export const translations = {
     testiTitle1: "Testimoni",
     testiTitleGrad: "Pelanggan Setia",
     testiSubtitle: "Bukti nyata kejujuran & transaksi sukses setiap hari di Sipa Store. Klik gambar untuk melihat dalam ukuran penuh.",
-    viewAllTesti: "Lihat Ribuan Testimoni Lainnya di WhatsApp",
+    viewAllTesti: "Info Rate DL/BGL Terkini",
 
     // Footer
     footerTagline: "SOLUSI KEBUTUHAN DIGITAL TERPERCAYA",
@@ -115,7 +115,7 @@ export const translations = {
     testiTitle1: "Customer",
     testiTitleGrad: "Testimonials",
     testiSubtitle: "Real evidence of honesty & successful transactions daily at Sipa Store. Click image for full resolution.",
-    viewAllTesti: "View Thousands More Testimonials on WhatsApp",
+    viewAllTesti: "Latest DL/BGL Rate Info",
 
     // Footer
     footerTagline: "YOUR TRUSTED DIGITAL SOLUTIONS HUB",
