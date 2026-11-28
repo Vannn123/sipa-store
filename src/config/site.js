@@ -1,6 +1,7 @@
 // Konfigurasi Kontak & Sosial Media Sipa Store
 export const siteConfig = {
   whatsappNumber: "6281377136411",
+  premiumWhatsappNumber: "6283171039685",
   instagramUrl: "https://www.instagram.com/sipastore.gt?igsi=cDl5aTluYmtlaHJj",
   whatsappChannel: "https://whatsapp.com/channel/0029VazgpNuE50UbUEFeqf2y",
 
@@ -40,7 +41,11 @@ export const siteConfig = {
 
     const langMap = messages[lang] || messages.id;
     const msg = langMap[service] || langMap.general;
-    return `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(msg)}`;
+    const targetNumber =
+      service === "premium"
+        ? siteConfig.premiumWhatsappNumber
+        : siteConfig.whatsappNumber;
+    return `https://wa.me/${targetNumber}?text=${encodeURIComponent(msg)}`;
   },
 
   getPremiumWaLink: (lang = "id", productName = "", selectedPlan = "") => {
@@ -55,6 +60,6 @@ export const siteConfig = {
         ? `Hello Sipa Store Admin, I'd like to ask about plans, pricing, and stock for ${productName}.`
         : `Halo Admin Sipa Store, saya ingin tanya paket, harga, dan stok untuk ${productName}.`;
     }
-    return `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(msg)}`;
+    return `https://wa.me/${siteConfig.premiumWhatsappNumber}?text=${encodeURIComponent(msg)}`;
   },
 };
