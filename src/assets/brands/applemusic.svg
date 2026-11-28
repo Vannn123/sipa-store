@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Apple Music">
+  <defs>
+    <linearGradient id="amBg" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#FC5C74"/>
+      <stop offset="55%" stop-color="#FA233B"/>
+      <stop offset="100%" stop-color="#D91632"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#amBg)"/>
+  <path fill="#FFFFFF" d="M366 106.5c0-6.2-5.4-10.7-11.5-9.5l-158 31.6c-4.7.9-8.5 5.1-8.5 9.9v181.2c-9.8-5.1-21.6-7.4-34.1-5.8-25.8 3.2-45.5 23.4-43.9 45.2 1.6 21.8 23.8 36.9 49.6 33.7 23.6-2.9 41.8-20 43.8-39.6.2-1.8.3-3.5.3-5.3V215.2l139-27.8v103.8c-9.8-5.1-21.6-7.4-34.1-5.8-25.8 3.2-45.5 23.4-43.9 45.2 1.6 21.8 23.8 36.9 49.6 33.7 23.6-2.9 41.8-20 43.8-39.6.2-1.8.3-3.5.3-5.3V106.5z"/>
+</svg>
